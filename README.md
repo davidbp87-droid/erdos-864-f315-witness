@@ -1,5 +1,9 @@
 # Erdős Problem #864 — a 26-point set with at most one repeated sum in [1, 315]
 
+## Correction / follow-up (2026-12-25)
+
+Correction / follow-up (2026-12-25, review): mirroring a Golomb ruler gives a 26-point set with at most one repeated sum inside [1, 308], so F(308) >= 26 already follows from that construction and supersedes the bound F(315) >= 26 claimed below. The explicit symmetric witness in [1, 315] in this package remains correct as verified, but it is not the best bound and no novelty for size 26 at N=315 should be inferred.
+
 **Partial result only.** This does not solve Erdős Problem #864 and is not a
 prize claim.
 
