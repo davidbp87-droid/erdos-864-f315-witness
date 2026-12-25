@@ -1,0 +1,6 @@
+Clean-copy test 2026-12-24: copied publish-864 to /tmp/clean-864,
+gcc -O2 -o search864sym search864sym.c -lm (OK).
+python3 verify864.py 315 <witness> -> |A|=26 valid=True repeated sums {316: 13},
+negative controls perturbed/duplicate/out-of-range all rejected, OVERALL PASS.
+Second witness N=320 also verified (repeated sums {321: 13}) and its search
+(seed 777) reproduced exactly on rerun (18,401,335 moves, same set).

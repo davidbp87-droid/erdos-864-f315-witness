@@ -1,0 +1,18 @@
+best obj=64 E=142 rmax=13 restarts=0 moves=5
+best obj=50 E=128 rmax=13 restarts=0 moves=6
+best obj=46 E=124 rmax=13 restarts=0 moves=8
+best obj=36 E=114 rmax=13 restarts=0 moves=29
+best obj=34 E=112 rmax=13 restarts=0 moves=80
+best obj=30 E=108 rmax=13 restarts=0 moves=109
+best obj=26 E=104 rmax=13 restarts=0 moves=128
+best obj=24 E=102 rmax=13 restarts=0 moves=143
+best obj=22 E=100 rmax=13 restarts=0 moves=195
+best obj=16 E=94 rmax=13 restarts=0 moves=245
+best obj=12 E=90 rmax=13 restarts=0 moves=721
+best obj=10 E=88 rmax=13 restarts=0 moves=7618
+best obj=8 E=86 rmax=13 restarts=0 moves=10566
+best obj=6 E=84 rmax=13 restarts=0 moves=28207
+best obj=4 E=82 rmax=13 restarts=3 moves=7986828
+best obj=0 E=78 rmax=13 restarts=7 moves=18950444
+s=26 N=315 sigma=316 BESTOBJ=0 E=78 rmax=13 restarts=7 moves=18950444
+A={5,11,16,20,23,47,57,73,86,87,106,108,131,185,208,210,229,230,243,259,269,293,296,300,305,311}
